@@ -1,0 +1,6 @@
+{
+  "name": "ระบบบันทึกข้อมูลติดตามอาการผู้ป่วยวิกฤต (ICU Flowsheet)",
+  "description": "ระบบบันทึกข้อมูลและติดตามอาการผู้ป่วยวิกฤต สำหรับพยาบาลวิชาชีพและทีมสหสาขา ครอบคลุม Vital Signs, Neurological, Ventilator, Continuous Infusions, Fluid Balance, SBAR Shift Handoff, Critical Alerts, Audit Logs และ Google Apps Script Export",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
